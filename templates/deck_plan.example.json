@@ -1,0 +1,74 @@
+{
+  "canvas": "1280x720",
+  "language": "zh-CN",
+  "scenario": "work-report",
+  "mode": "briefing",
+  "style": "consulting",
+  "core_hook": "完成92%，差在两家旗舰店",
+  "pages": [
+    {
+      "id": "P01",
+      "role": "cover",
+      "layout": "cover_split_color",
+      "title": "华东区 Q3 经营复盘",
+      "message": "完成 92%，Q4 向两家旗舰店倾斜",
+      "blocks": [
+        { "kind": "text", "content": "2026 Q3 · 区域经营会" }
+      ],
+      "notes": "开场先给结论：Q3 完成 92%，缺口集中在两家旗舰店。今天只讨论三个动作。"
+    },
+    {
+      "id": "P02",
+      "role": "data",
+      "layout": "data_metric_strip",
+      "title": "营收完成 92%，缺口集中在两家旗舰店",
+      "message": "整体缺口 8 个百分点，两家店占 6.2",
+      "data": [
+        {
+          "kind": "chart",
+          "chartType": "bar",
+          "barDir": "col",
+          "categories": ["Q1", "Q2", "Q3"],
+          "series": [{ "name": "完成率", "values": [95, 96, 92] }],
+          "source": "q3-sales.xlsx"
+        }
+      ],
+      "notes": "Q1、Q2 都在 95% 以上，Q3 掉到 92%。拆到门店看，两家旗舰店合计贡献了 6.2 个百分点的缺口。"
+    },
+    {
+      "id": "P03",
+      "role": "content",
+      "layout": "content_aligned_columns",
+      "title": "Q4 只做三个动作",
+      "message": "补货、调陈列、盯转化，其余不动",
+      "blocks": [
+        { "kind": "bullets", "content": "补货：两家旗舰店优先，周度滚动" },
+        { "kind": "bullets", "content": "陈列：主推款移到入口第一组货架" },
+        { "kind": "bullets", "content": "转化：店长每日看进店-成交漏斗" }
+      ],
+      "notes": "三个动作都有负责人和复盘节奏；其余门店维持现有策略，不再加动作。"
+    },
+    {
+      "id": "P04",
+      "role": "closing",
+      "layout": "closing_cta",
+      "title": "本周确认资源，下周开始执行",
+      "message": "需要区域批准补货额度与陈列调整",
+      "blocks": [
+        { "kind": "text", "content": "负责人：区域运营 · 门店店长" }
+      ],
+      "notes": "请区域本周内确认补货额度；下周一开始执行，两周后复盘。"
+    }
+  ],
+  "requirements": {
+    "slideCount": 4,
+    "pages": [
+      {
+        "slideIndex": 1,
+        "required": [
+          { "type": "chart", "kind": "bar", "editableData": true }
+        ]
+      }
+    ]
+  }
+}
