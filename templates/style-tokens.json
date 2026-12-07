@@ -1,0 +1,129 @@
+{
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "margin": 48
+  },
+  "typeScale": {
+    "kpi": 72,
+    "h1": 44,
+    "h2": 30,
+    "h3": 21,
+    "body": 18,
+    "caption": 13
+  },
+  "styles": {
+    "consulting": {
+      "background": "#F7F8FA",
+      "surface": "#FFFFFF",
+      "text": "#1F2933",
+      "muted": "#5B6770",
+      "primary": "#1F3A5F",
+      "secondary": "#E07A2F",
+      "fonts": { "cjkTitle": "思源黑体", "latinTitle": "Inter", "body": "思源黑体" }
+    },
+    "data-journalism": {
+      "background": "#FFFFFF",
+      "surface": "#F5F5F5",
+      "text": "#111827",
+      "muted": "#6B7280",
+      "primary": "#111827",
+      "secondary": "#D64545",
+      "fonts": { "cjkTitle": "思源黑体", "latinTitle": "Inter", "body": "思源黑体" }
+    },
+    "academic": {
+      "background": "#FFFFFF",
+      "surface": "#F3F6FA",
+      "text": "#1F2933",
+      "muted": "#52606D",
+      "primary": "#245B91",
+      "secondary": "#7A9CC6",
+      "fonts": { "cjkTitle": "思源宋体", "latinTitle": "Times New Roman", "body": "思源黑体" }
+    },
+    "swiss-minimal": {
+      "background": "#FAFAF8",
+      "surface": "#FFFFFF",
+      "text": "#161616",
+      "muted": "#595959",
+      "primary": "#161616",
+      "secondary": "#E63946",
+      "fonts": { "cjkTitle": "思源黑体", "latinTitle": "Helvetica Neue", "body": "思源黑体" }
+    },
+    "red-gold": {
+      "background": "#FFF9EF",
+      "surface": "#FFFFFF",
+      "text": "#3A1C18",
+      "muted": "#7A5A50",
+      "primary": "#8C1D18",
+      "secondary": "#C9A227",
+      "fonts": { "cjkTitle": "思源宋体", "latinTitle": "Times New Roman", "body": "思源黑体" }
+    },
+    "editorial": {
+      "background": "#F4F1EA",
+      "surface": "#FFFFFF",
+      "text": "#1F1F1B",
+      "muted": "#5F5B52",
+      "primary": "#2F4F3E",
+      "secondary": "#B07D4F",
+      "fonts": { "cjkTitle": "思源宋体", "latinTitle": "Georgia", "body": "思源黑体" }
+    },
+    "photo-editorial": {
+      "background": "#1C1C1C",
+      "surface": "#262626",
+      "text": "#F5F5F5",
+      "muted": "#B3B3B3",
+      "primary": "#FFFFFF",
+      "secondary": "#D4A373",
+      "fonts": { "cjkTitle": "思源宋体", "latinTitle": "Inter", "body": "思源黑体" }
+    },
+    "dark-tech": {
+      "background": "#0B1220",
+      "surface": "#121C2E",
+      "text": "#E5E7EB",
+      "muted": "#94A3B8",
+      "primary": "#38BDF8",
+      "secondary": "#8B5CF6",
+      "fonts": { "cjkTitle": "思源黑体", "latinTitle": "Inter", "body": "思源黑体" }
+    },
+    "soft-rounded": {
+      "background": "#FBF7F0",
+      "surface": "#FFFFFF",
+      "text": "#2F2A26",
+      "muted": "#6B625A",
+      "primary": "#2A6F97",
+      "secondary": "#E76F51",
+      "fonts": { "cjkTitle": "思源黑体", "latinTitle": "Nunito", "body": "思源黑体" }
+    },
+    "warm-brand": {
+      "background": "#FFF9F2",
+      "surface": "#FFFFFF",
+      "text": "#3A2A22",
+      "muted": "#7A6355",
+      "primary": "#B5533C",
+      "secondary": "#6B7A4F",
+      "fonts": { "cjkTitle": "思源宋体", "latinTitle": "Georgia", "body": "思源黑体" }
+    }
+  },
+  "layoutVariants": {
+    "cover": [
+      "cover_typography_hero",
+      "cover_split_color",
+      "cover_split_image"
+    ],
+    "content": [
+      "content_left_text_right_image",
+      "content_aligned_columns",
+      "content_hero_big_number",
+      "content_two_column_comparison",
+      "content_timeline_horizontal",
+      "content_full_image_text_overlay"
+    ],
+    "data": [
+      "data_chart_with_insight",
+      "data_metric_strip"
+    ],
+    "closing": [
+      "closing_cta"
+    ]
+  }
+}
